@@ -72,6 +72,7 @@ Requirements:
 - Format as a complete HTML page with proper head/meta tags
 - Use inline CSS for a clean purple-themed design (#2D1B69, #7C3AED, #A78BFA)
 - Include a CTA section linking to https://neet.padhle.in
+- End the article body with an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences
 
 Output only the complete HTML document, nothing else."""
 
