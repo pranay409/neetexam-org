@@ -81,7 +81,8 @@ Output only the complete HTML document, nothing else."""
         max_tokens=4096,
         messages=[{"role": "user", "content": prompt}]
     )
-    return message.content[0].text
+    # Remove markdown code fences (```html ... ```) the model sometimes wraps around its answer  # _strip_fences
+    return re.sub(r"(?m)^[ \t]*```[a-zA-Z]*[ \t]*$\n?", "", message.content[0].text).strip()
 
 def main():
     topic = get_topic()
