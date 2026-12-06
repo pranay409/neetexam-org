@@ -64,6 +64,7 @@ def generate_article(topic):
     prompt = f"""Write a detailed, helpful article for NEET aspirants about: {topic}
 
 Requirements:
+- Facts to keep right: NEET UG is a multiple-choice paper of 180 questions (4 marks for a right answer, minus 1 for a wrong one, 720 total); it has no long-answer or 'X-mark' questions. Do not invent dates, seat numbers, cutoffs or student counts: if a number changes every year, say so and point students to the official NTA, MCC or NMC notices.
 - 600-800 words of genuine, practical content
 - Write naturally as an expert educator would, not like AI
 - Include specific actionable advice
