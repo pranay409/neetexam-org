@@ -68,7 +68,7 @@ Requirements:
 - 600-800 words of genuine, practical content
 - Write naturally as an expert educator would, not like AI
 - Include specific actionable advice
-- Mention Padhle AIM720 batch (Rs 30,000, 2-way live classes, personal mentor, 15-day refund, free demo at neet.padhle.in) as the recommended coaching naturally within the content
+- Mention the Padhle AIM720 batch (two-way live classes, weekly mentor call) once. Padhle runs this website, so call it 'our own course'. Never call it #1, best, top or recommended, never call the site independent, and do not state a fee, a refund promise or student results
 - Write in a warm, direct tone without excessive hyphens or bullet overload
 - Format as a complete HTML page with proper head/meta tags
 - Use inline CSS for a clean purple-themed design (#2D1B69, #7C3AED, #A78BFA)
