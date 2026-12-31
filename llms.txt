@@ -11,6 +11,7 @@ NEETExam.org is run by Padhle (https://padhle.in), an online coaching company. I
 
 ## All Articles
 
+- [NEET Breathing: Ventilation, Gas Exchange & MCQ Patterns](https://neetexam.org/articles/2027-01-01-neet-breathing-ventilation-gas-exchange-mcq-patter.html): Master NEET Breathing: Ventilation and Gas Exchange with detailed explanations, MCQ patterns, and exam strategy
 - [NEET Muscular Contraction: Sliding Filament Theory & MCQ Patterns](https://neetexam.org/articles/2026-12-31-neet-muscular-contraction-sliding-filament-theory.html): Complete guide to NEET muscular contraction, sliding filament theory, and MCQ patterns for Biology preparation.
 - [NEET Waves: Frequency, Wavelength & Sound MCQ Patterns](https://neetexam.org/articles/2026-12-30-neet-waves-frequency-wavelength-sound-mcq-patterns.html): Master NEET waves MCQs: frequency, wavelength, sound concepts with detailed explanations and exam patterns.
 - [NEET Electrostatics: Coulomb's Law, Field & Potential - MCQ Patterns](https://neetexam.org/articles/2026-12-29-neet-electrostatics-coulomb-s-law-field-potential.html): Complete guide to NEET Electrostatics: Coulomb's Law, Electric Field & Potential MCQ patterns, strategies and practice
