@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEET Rotational Motion: Torque, Moment of Inertia & MCQ Patterns</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: linear-gradient(135deg, #f5f3ff 0%, #faf8ff 100%);
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2D1B69 0%, #7C3AED 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        section {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+        
+        h2 {
+            color: #2D1B69;
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #7C3AED;
+            padding-left: 1rem;
+        }
+        
+        h3 {
+            color: #7C3AED;
+            font-size: 1.2rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+        
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.5rem 0;
+        }
+        
+        table th {
+            background-color: #7C3AED;
+            color: white;
+            padding: 12px 8px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        table td {
+            padding: 10px 8px;
+            border: 1px solid #ddd;
+        }
+        
+        table tr:nth-child(even) {
+            background-color: #f9f7ff;
+        }
+        
+        .highlight {
+            background-color: #A78BFA;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 6px;
+            margin: 1.5rem 0;
+        }
+        
+        .highlight strong {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .worked-example {
+            background-color: #f0ebff;
+            padding: 1.5rem;
+            border-left: 4px solid #7C3AED;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+        
+        .worked-example h4 {
+            color: #2D1B69;
+            margin-bottom: 1rem;
+        }
+        
+        .worked-example p {
+            font-family: 'Courier New', monospace;
+            font-size: 0.95rem;
+            margin-bottom: 0.8rem;
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, #2D1B69 0%, #7C3AED 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        .cta-section a {
+            display: inline-block;
+            background-color: white;
+            color: #2D1B69;
+            padding: 1rem 2rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .cta-section a:hover {
+            transform: scale(1.05);
+        }
+        
+        .faq-section h2 {
+            margin-top: 2rem;
+        }
+        
+        .faq-item h3 {
+            margin-top: 1.2rem;
+            font-size: 1.1rem;
+        }
+        
+        .faq-item p {
+            color: #555;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+<link rel="canonical" href="https://neetexam.org/articles/2027-01-02-neet-rotational-motion-torque-moment-of-inertia-mc.html">
+<meta property="og:title" content="NEET Rotational Motion: Torque, Moment of Inertia &amp; MCQ Patterns">
+<meta property="og:description" content="NEET Rotational Motion: Torque, Moment of Inertia &amp; MCQ Patterns">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://neetexam.org/articles/2027-01-02-neet-rotational-motion-torque-moment-of-inertia-mc.html">
+<meta property="og:site_name" content="NEETExam">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="NEET Rotational Motion: Torque, Moment of Inertia &amp; MCQ Patterns">
+<meta name="twitter:description" content="NEET Rotational Motion: Torque, Moment of Inertia &amp; MCQ Patterns">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "NEET Rotational Motion: Torque, Moment of Inertia & MCQ Patterns", "description": "NEET Rotational Motion: Torque, Moment of Inertia & MCQ Patterns", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Organization", "name": "NEETExam", "url": "https://neetexam.org/"}, "publisher": {"@type": "Organization", "name": "NEETExam", "url": "https://neetexam.org/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://neetexam.org/articles/2027-01-02-neet-rotational-motion-torque-moment-of-inertia-mc.html"}, "articleSection": "NEET"}</script>
+<script type="application/ld+json" id="padhle-faq-schema">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I know when to use energy conservation versus τ = Iα?", "acceptedAnswer": {"@type": "Answer", "text": "Use τ = Iα when the question asks for acceleration, torque, or force directly. Use energy conservation when it asks for velocity, height, or energy, or when you need to find a final state and do not care about the path. Many rolling problems are faster with energy; pure rotational dynamics is faster with τ = Iα."}}, {"@type": "Question", "name": "Why does a hollow sphere roll slower than a solid disk down an incline?", "acceptedAnswer": {"@type": "Answer", "text": "Because the hollow sphere has a larger moment of inertia (2/3 MR² vs. 1/2 MR² for the disk). More energy goes into rotation, leaving less for translation. The no-slip condition v = ωR then gives a lower translational velocity for the hollow sphere."}}, {"@type": "Question", "name": "Do I need to memorize every moment of inertia formula?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, at least the six standard ones in the table above. NEET does not give you a formula sheet, and these appear in nearly every physics paper. Spend an afternoon deriving them from scratch to understand where they come from, then drill them until they are automatic recall."}}, {"@type": "Question", "name": "How do I avoid confusing angular momentum with rotational kinetic energy?", "acceptedAnswer": {"@type": "Answer", "text": "Angular momentum is L = Iω and is conserved in isolated systems (no external torque). Rotational kinetic energy is KE = (1/2)Iω² and is NOT conserved in inelastic collisions. Always ask: does the question conserve or compare energy, or does it ask about momentum? That tells you which formula to use."}}, {"@type": "Question", "name": "What is the parallel axis theorem and when do I need it?", "acceptedAnswer": {"@type": "Answer", "text": "The parallel axis theorem (I = I cm + Md²) lets you find the moment of inertia about any axis if you know it about the center of mass. Use it when a problem gives you I about one axis and asks for it about a different, parallel axis. It is tested occasionally in NEET and saves time by avoiding re-derivation."}}]}</script>
+</head>
+<body><div style="max-width:800px;margin:20px auto 0;padding:0 20px;font-family:-apple-system,sans-serif;font-size:0.88rem;color:#6b7280;">By <a href="https://neet.padhle.in" style="color:#7C3AED;text-decoration:none;font-weight:600;">Ananya Sharma</a> &middot; 📅 January 02, 2027</div>
+    <header>
+        <h1>NEET Rotational Motion Mastery</h1>
+        <p>Torque, Moment of Inertia & High-Yield MCQ Patterns</p>
+    </header>
+    
+    <div class="container">
+        <section>
+            <h2>Why Rotational Motion Matters in NEET</h2>
+            <p>Rotational motion sits at the heart of Physics and appears in several different question types—single-concept MCQs, numerical problem-solving, and conceptual reasoning. The topic tests both your understanding of angular analogs to linear motion and your ability to apply multiple concepts in a single problem. Since you have roughly one minute per question across all subjects during the 180-minute NEET exam, you need to recognize patterns quickly and avoid calculation-heavy approaches where possible.</p>
+            <p>The core challenge is that many students learn the formulas in isolation: torque here, moment of inertia there, energy separately. In reality, NEET builds scenarios where a single problem pulls together rotational dynamics, energy conservation, and angular momentum—often in a single MCQ. Mastering the conceptual backbone and the standard setups will let you solve these in well under a minute.</p>
+        </section>
+        
+        <section>
+            <h2>Core Concepts: Torque and Angular Acceleration</h2>
+            <p>Torque is the rotational analog of force. Just as force causes linear acceleration, torque causes angular acceleration. The defining relationship is <strong>τ = Iα</strong>, where τ is torque, I is moment of inertia, and α is angular acceleration. This is the rotational equivalent of F = ma.</p>
+            <p>Torque is calculated as <strong>τ = r × F</strong> (the vector cross product), or in scalar form, <strong>τ = rF sin θ</strong>, where r is the perpendicular distance from the axis to the line of action of the force. The most common setup is perpendicular application, giving <strong>τ = rF</strong>. Always identify the axis of rotation first—it shapes everything that follows.</p>
+            <p>A key insight: a force applied along a line passing through the axis produces zero torque. Many NEET problems test whether you can spot this and eliminate wrong answers quickly. If a force acts at the center of mass or along the axis, it accelerates the entire system without causing rotation.</p>
+            
+            <h3>Moment of Inertia: The Rotational Mass</h3>
+            <p>Moment of inertia (I) is a measure of resistance to angular acceleration. Unlike mass, which is the same everywhere, moment of inertia depends on the distribution of mass around the axis. The same object has different moments of inertia about different axes.</p>
+            <p>For a point mass at distance r from the axis: <strong>I = mr²</strong>. For extended objects, you integrate: <strong>I = ∫ r² dm</strong>. NEET does not expect you to derive moments of inertia for unusual shapes, but you must know the standard forms:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Object</th>
+                        <th>Axis</th>
+                        <th>Moment of Inertia</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Solid cylinder or disk</td>
+                        <td>Central, perpendicular to base</td>
+                        <td>I = (1/2)MR²</td>
+                    </tr>
+                    <tr>
+                        <td>Thin hoop or ring</td>
+                        <td>Central, perpendicular to plane</td>
+                        <td>I = MR²</td>
+                    </tr>
+                    <tr>
+                        <td>Solid sphere</td>
+                        <td>Diameter</td>
+                        <td>I = (2/5)MR²</td>
+                    </tr>
+                    <tr>
+                        <td>Hollow sphere</td>
+                        <td>Diameter</td>
+                        <td>I = (2/3)MR²</td>
+                    </tr>
+                    <tr>
+                        <td>Thin rod</td>
+                        <td>Perpendicular, through center</td>
+                        <td>I = (1/12)ML²</td>
+                    </tr>
+                    <tr>
+                        <td>Thin rod</td>
+                        <td>Perpendicular, through one end</td>
+                        <td>I = (1/3)ML²</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <p>The parallel axis theorem is often tested: <strong>I = I<sub>cm</sub> + Md²</strong>, where I<sub>cm</sub> is the moment of inertia about the center of mass and d is the distance from the center of mass to the new axis. This allows you to find the moment of inertia about any axis if you know it about the center of mass.</p>
+        </section>
+        
+        <section>
+            <h2>Rotational Kinetic Energy and Angular Momentum</h2>
+            <p>Rotational kinetic energy is <strong>KE<sub>rot</sub> = (1/2)Iω²</strong>, where ω is angular velocity. When an object both rotates and translates, the total kinetic energy is <strong>KE<sub>total</sub> = (1/2)Mv<sub>cm</sub>² + (1/2)Iω²</strong>. Many NEET problems involve rolling motion, where v<sub>cm</sub> = ωR (no slipping condition), and energy conservation becomes a powerful tool.</p>
+            <p>Angular momentum is <strong>L = Iω</strong>. The torque equation can also be written as <strong>τ = dL/dt</strong>. When no external torque acts (isolated system), angular momentum is conserved: <strong>L<sub>initial</sub> = L<sub>final</sub>. This leads to classic problems like a spinning person pulling in their arms and spinning faster, or two disks coming into contact and reaching a common angular velocity.</p>
+            
+            <div class="highlight">
+                <strong>Key Insight for MCQ Speed:</strong>
+                In a collision or sudden coupling problem where angular momentum is conserved, set I₁ω₁ = I₂ω₂ (or I₁ω₁ + I₂ω₂ = (I₁ + I₂)ω<sub>final</sub>) immediately. This single step often unlocks the answer without needing to think about forces or torques.
+            </div>
+        </section>
+        
+        <section>
+            <h2>Rolling Motion Without Slipping</h2>
+            <p>Rolling is a combination of rotation and translation. The no-slip condition is <strong>v<sub>cm</sub> = ωR</strong>. For rolling down an incline without slipping, energy conservation gives a clean formula:</p>
+            <p><strong>v<sub>cm</sub> = √(2gh / (1 + I/(MR²)))</strong></p>
+            <p>Notice that the moment of inertia affects the final velocity. A hollow sphere reaches the bottom slower than a solid disk rolling down the same incline because more of its energy goes into rotation. This is tested in single-concept and comparison-type questions regularly.</p>
+            <p>Friction acts along the slope but does not dissipate energy in pure rolling—it only enables the no-slip condition by providing the torque needed for rotation. This is why friction force is often difficult to calculate directly; it is easier to use energy conservation and the constraint v = ωR.</p>
+        </section>
+        
+        <section>
+            <h2>Worked Example: Angular Momentum Conservation</h2>
+            <div class="worked-example">
+                <h4>Problem</h4>
+                <p>A disk of mass 2 kg and radius 0.5 m rotates about its central axis at 20 rad/s. A second identical disk, initially at rest, is dropped onto the first and they stick together. What is their common angular velocity after coupling?</p>
+                
+                <h4>Solution</h4>
+                <p><strong>Given:</strong> M₁ = M₂ = 2 kg, R = 0.5 m, ω₁ = 20 rad/s, ω₂ = 0</p>
+                <p><strong>Step 1:</strong> Calculate I for one disk: I = (1/2)MR² = (1/2)(2)(0.5)² = 0.25 kg·m²</p>
+                <p><strong>Step 2:</strong> Initial angular momentum: L<sub>i</sub> = I₁ω₁ = 0.25 × 20 = 5 kg·m²/s</p>
+                <p><strong>Step 3:</strong> Total moment of inertia after coupling: I<sub>total</sub> = 0.25 + 0.25 = 0.5 kg·m²</p>
+                <p><strong>Step 4:</strong> Apply conservation: L<sub>i</sub> = L<sub>f</sub> → 5 = 0.5 × ω<sub>f</sub></p>
+                <p><strong>ω<sub>f</sub> = 10 rad/s</strong></p>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Common MCQ Patterns and Trap Answers</h2>
+            
+            <h3>Pattern 1: "Which Object Reaches the Bottom First?"</h3>
+            <p>A classic comparison question asks which of several rolling objects reaches the bottom of an incline first. The answer depends entirely on the moment of inertia: smaller I means more energy goes into translation, not rotation, so higher final speed. A solid sphere is faster than a hollow sphere, which is faster than a hoop. Many students mistakenly think mass or radius alone determines the answer—they do not.</p>
+            
+            <h3>Pattern 2: Torque Direction and Sign</h3>
+            <p>Questions often present a diagram and ask for the direction of angular acceleration. Students must remember the right-hand rule: curl your fingers in the direction of positive rotation, and your thumb points in the direction of the angular velocity and angular acceleration vectors. A common trap is giving the direction of the force instead of the torque.</p>
+            
+            <h3>Pattern 3: Moment of Inertia About Different Axes</h3>
+            <p>A problem specifies an object and gives you its moment of inertia about one axis, then asks for it about another. Always use the parallel axis theorem or recognize that moving the axis farther from the mass increases I. Wrong answers often swap terms in the formula or forget the offset term entirely.</p>
+            
+            <h3>Pattern 4: Equilibrium of Rotating Bodies</h3>
+            <p>For a body in rotational equilibrium, the net torque is zero: Σ τ = 0. This pairs with translational equilibrium (Σ F = 0). A beam balanced on a pivot, a ladder leaning against a wall, or a horizontal rod held by two strings all follow this principle. Missing any force or calculating its torque incorrectly will lead straight to a wrong answer.</p>
+            
+            <h3>Pattern 5: Energy Loss in Inelastic Collisions</h3>
+            <p>When two rotating objects collide and stick (as in the worked example above), kinetic energy is not conserved, but angular momentum is. Many students get confused and try to conserve energy as well. Calculate the initial and final kinetic energies separately to see the loss—and understand why it must be there.</p>
+        </section>
+        
+        <section>
+            <h2>Strategy for NEET-Style Speed</h2>
+            <p>Rotational motion questions demand rapid pattern recognition. When you read a problem, immediately ask: Is this about torque and angular acceleration? Angular momentum conservation? Energy conservation in rolling? Moment of inertia about a specific axis? Once you identify the category, grab the relevant formula and plug in numbers—no need to rederive anything during the exam.</p>
+            <p>Dimensional analysis is your friend. Torque has units of N·m, angular velocity is rad/s, moment of inertia is kg·m². If an answer has the wrong units, it is wrong. This check takes a few seconds and catches careless errors.</p>
+            <p>Finally, make rough sketches when a question describes a physical setup. A small diagram of which way forces point, where the axis is, and how far forces are from the axis prevents mental slip-ups and helps you apply the right formula confidently.</p>
+            
+            <div class="highlight">
+                <strong>Study Habit:</strong>
+                Solve rotational problems in groups of three to five on the same object or scenario. This trains your brain to shift between similar setups quickly. For example, solve a solid sphere, hollow sphere, and disk rolling down an incline back-to-back. You will spot the moment of inertia factor immediately in the third problem.
+            </div>
+        </section>
+        
+        <section>
+            <h2>Connecting to Mechanics as a Whole</h2>
+            <p>Rotational motion is not isolated. Problems often merge it with Newton's laws, circular motion, and energy. For instance, a question might give you a torque, ask you to find angular acceleration, then ask how long it takes to reach a certain angular velocity. That is three linear steps, each building on the previous answer. When you revise rotational concepts, always connect them back to the linear analogs: F ↔ τ, m ↔ I, a ↔ α, p ↔ L.</p>
+            <p>Our own course, Padhle AIM720, includes two-way live classes where you can ask whether a concept you are unsure about connects to rotational motion, and our instructors will clarify the links in real time. The weekly mentor calls are useful for identifying which rotational setups trip you up most and structuring your practice.</p>
+        </section>
+        
+        <section class="cta-section">
+            <h2>Master Rotational Motion with Expert Guidance</h2>
+            <p>Rotational motion problems become manageable once you internalize the patterns and the moment-of-inertia values. If you are struggling to solve these questions within the time limit, or if certain scenarios keep confusing you, structured support and targeted practice will make a real difference.</p>
+            <a href="https://neet.padhle.in">Explore Padhle AIM720</a>
+        </section>
+        
+        <section class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <h3>How do I know when to use energy conservation versus τ = Iα?</h3>
+                <p>Use τ = Iα when the question asks for acceleration, torque, or force directly. Use energy conservation when it asks for velocity, height, or energy, or when you need to find a final state and do not care about the path. Many rolling problems are faster with energy; pure rotational dynamics is faster with τ = Iα.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Why does a hollow sphere roll slower than a solid disk down an incline?</h3>
+                <p>Because the hollow sphere has a larger moment of inertia (2/3 MR² vs. 1/2 MR² for the disk). More energy goes into rotation, leaving less for translation. The no-slip condition v = ωR then gives a lower translational velocity for the hollow sphere.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Do I need to memorize every moment of inertia formula?</h3>
+                <p>Yes, at least the six standard ones in the table above. NEET does not give you a formula sheet, and these appear in nearly every physics paper. Spend an afternoon deriving them from scratch to understand where they come from, then drill them until they are automatic recall.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>How do I avoid confusing angular momentum with rotational kinetic energy?</h3>
+                <p>Angular momentum is L = Iω and is conserved in isolated systems (no external torque). Rotational kinetic energy is KE = (1/2)Iω² and is NOT conserved in inelastic collisions. Always ask: does the question conserve or compare energy, or does it ask about momentum? That tells you which formula to use.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>What is the parallel axis theorem and when do I need it?</h3>
+                <p>The parallel axis theorem (I = I<sub>cm</sub> + Md²) lets you find the moment of inertia about any axis if you know it about the center of mass. Use it when a problem gives you I about one axis and asks for it about a different, parallel axis. It is tested occasionally in NEET and saves time by avoiding re-derivation.</p>
+            </div>
+        </section>
+    </div>
+    
+    <!-- padhle-related --><nav aria-label="Related articles" style="max-width:760px;margin:32px auto;padding:0 20px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div style="font-size:18px;font-weight:700;margin-bottom:8px;color:#1F1F1F">Related articles</div><ul style="margin:0;padding-left:18px;font-size:16px;line-height:1.5"><li style="margin:6px 0"><a href="https://neetexam.org/articles/2027-01-01-neet-breathing-ventilation-gas-exchange-mcq-patter.html" style="color:#C2410C;text-decoration:none">NEET Breathing: Ventilation, Gas Exchange & MCQ Patterns</a></li><li style="margin:6px 0"><a href="https://neetexam.org/articles/2026-12-31-neet-muscular-contraction-sliding-filament-theory.html" style="color:#C2410C;text-decoration:none">NEET Muscular Contraction: Sliding Filament Theory & MCQ Patterns</a></li><li style="margin:6px 0"><a href="https://neetexam.org/articles/2026-12-30-neet-waves-frequency-wavelength-sound-mcq-patterns.html" style="color:#C2410C;text-decoration:none">NEET Waves: Frequency, Wavelength & Sound MCQ Patterns</a></li><li style="margin:6px 0"><a href="https://neetexam.org/articles/2026-12-29-neet-electrostatics-coulomb-s-law-field-potential.html" style="color:#C2410C;text-decoration:none">NEET Electrostatics: Coulomb's Law, Field & Potential - MCQ Patterns</a></li></ul></nav>
+<footer>
+        <p>&copy; 2027 Padhle Education. Rotational Motion is a core Physics topic for NEET UG. Study consistently, practice problems within time limits, and connect concepts to the larger picture of mechanics.</p>
+    </footer>
+<!-- padhle-tracker --><script>(function(){var E="https://padhle-blog-tracker.lovable.app/api/public/track";var s=location.hostname.replace(/^www\./,"");var v="anon";try{v=localStorage.getItem("pt_vid");if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("pt_vid",v)}}catch(e){}function send(d){d.site=s;d.path=location.pathname;d.visitor_id=v;d.referrer=document.referrer||"";var b=JSON.stringify(d);try{if(navigator.sendBeacon&&navigator.sendBeacon(E,b))return}catch(e){}try{fetch(E,{method:"POST",body:b,keepalive:true,headers:{"Content-Type":"text/plain"}})}catch(e){}}send({event:"view"});document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a&&/(^|\.)padhle\.in$/i.test(a.hostname)){send({event:"click",target:a.href})}},true)})();</script>
+</body>
+</html>
